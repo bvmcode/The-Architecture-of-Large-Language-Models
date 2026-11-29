@@ -1,6 +1,6 @@
 # The Architecture of Large Language Models
 
-### Video course created with Claude Code with Fable 5.2
+### Video course created with Claude Code and Fable 5.2
 
 ### Follow along with the [YouTube playlist](https://www.youtube.com/playlist?list=PLNUPhIayvx0c).
 
