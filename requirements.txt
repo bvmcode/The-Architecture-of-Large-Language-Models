@@ -1,0 +1,13 @@
+# Python dependencies for the course pipeline and demos (Python 3.12).
+# Install:  uv venv --python 3.12 .venv && uv pip install -r requirements.txt
+torch>=2.5            # demos, tiny GPT, and the Kokoro TTS backend
+numpy
+matplotlib
+kokoro>=0.9.4         # Kokoro-82M neural text-to-speech (Apache-2.0), narration
+soundfile             # WAV I/O for narration assembly
+tiktoken              # real GPT-2 BPE tokenizer for tokenization examples
+transformers          # distil-whisper speech recognition used by narration QA
+nbformat              # notebook generation
+nbclient              # notebook execution checks
+ipykernel
+pillow                # contact sheets for visual QA

@@ -4,6 +4,8 @@
 # Keep these files.
 !.gitignore
 !/README.md
+!/package.json
+!/requirements.txt
 
 # Keep these trees.
 !/python_demos/
