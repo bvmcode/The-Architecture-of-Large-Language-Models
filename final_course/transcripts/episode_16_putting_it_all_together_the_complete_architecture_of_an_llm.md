@@ -147,7 +147,7 @@ alignment, multimodal models that also take in images and sound, and agents that
 a large subject of its own. And keep the objective in mind. The model produces what is likely, not
 what has been verified. Fluent text can still be wrong.
 
-## [11:41] Where to go next
+## [11:40] Where to go next
 
 Where should you go from here? Three suggestions. First, read the paper that introduced the
 transformer: "Attention Is All You Need", by Vaswani and colleagues, 2017. You now have what you

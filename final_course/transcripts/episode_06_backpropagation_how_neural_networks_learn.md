@@ -249,7 +249,7 @@ the second hidden neuron, as a product of four local derivatives. You should get
 this episode's Python program. Then change the target from 2 to 0.5, predict the sign of every
 gradient, and check that all three methods still agree.
 
-## [21:36] Next episode
+## [21:35] Next episode
 
 We can now compute a gradient, and take one step downhill. In the next episode, we take many:
 gradient descent, learning rates, batches, and the optimizers that train real language models. I'll

@@ -61,7 +61,7 @@ the last dimension into 4 × 32, and transpose moves the head dimension forward,
 its own matrix of queries. The fourth layer, W_O, mixes the results of the heads back together at
 the end.
 
-## [4:21] Step 3 · Attention: the forward pass
+## [4:20] Step 3 · Attention: the forward pass
 
 Now the forward pass of attention, line by line, next to the formula from episode nine. Three lines
 compute the queries, keys and values of every token, split into heads. Each has shape B × heads × T
@@ -126,7 +126,7 @@ embedding tables hold about 25,000. Attention, in all four blocks, about 263,000
 forward networks about 527,000: nearly two thirds of the model. In total: 824,832 parameters. Nearly
 all of them start as small random numbers.
 
-## [9:48] Step 6 · Targets and the loss
+## [9:47] Step 6 · Targets and the loss
 
 A random model must be trained, and training needs a loss. The data makes that easy. Cut a chunk of
 text for the input, and the same chunk shifted by one character is the target. So at every position,
@@ -136,7 +136,7 @@ averaged over all B × T positions. What should it be before training? A model t
 spreads its probability evenly: 1/65 for each character. And −ln(1/65) is ln 65: about 4.17. Our
 untrained model scores 4.21. It is just as ignorant as it should be.
 
-## [10:44] Step 7 · The training step
+## [10:43] Step 7 · The training step
 
 Here is the entire training step: five lines, the loop from episode twelve. Take a batch: 64 random
 chunks of text, with their shifted targets. Forward propagation: the model computes the logits and

@@ -4,7 +4,7 @@
 
 > From one step downhill to a network that has actually learned
 
-**Transcript** · Runtime: 18:28
+**Transcript** · Runtime: 18:27
 
 ## [0:00] Opening
 
@@ -203,7 +203,7 @@ iteration; one pass over the data is an epoch. Four. Overfitting is validation l
 training loss falls. Weight decay, dropout and early stopping fight it. Five. Good initialization
 keeps gradients from vanishing or exploding, and AdamW is the standard optimizer for LLMs.
 
-## [17:13] Check your understanding
+## [17:12] Check your understanding
 
 Here are five questions to check your understanding. Pause the video and try to answer each one out
 loud. What are the four parts of one gradient descent step? What goes wrong when the learning rate

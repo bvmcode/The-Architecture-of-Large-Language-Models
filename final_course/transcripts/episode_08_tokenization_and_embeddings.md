@@ -4,7 +4,7 @@
 
 > How text becomes the numbers a neural network can compute with
 
-**Transcript** · Runtime: 15:09
+**Transcript** · Runtime: 15:07
 
 ## [0:00] Opening
 
@@ -111,7 +111,7 @@ think of two tokens that appear in similar contexts, like "cat" and "dog". Both 
 the same kinds of words. To predict those surroundings, the model needs much the same information
 from each. So they receive similar updates, and their vectors drift toward each other.
 
-## [8:24] Embedding space
+## [8:23] Embedding space
 
 The result is a kind of map. Each token's vector is a point in a space with hundreds of dimensions.
 We cannot draw that, so here is a sketch in two dimensions. It is an illustration, not real model
@@ -121,7 +121,7 @@ normalized form called cosine similarity: the dot product divided by the lengths
 It is 1 when two vectors point the same way, near 0 when they are unrelated, and negative when they
 point apart. In our toy table, "cat" and "dog" score 0.99; "cat" and "on", −0.54.
 
-## [9:13] Directions carry meaning — with limits
+## [9:12] Directions carry meaning — with limits
 
 Directions in this space can carry meaning too. In 2013, researchers studying word vectors from a
 model called word2vec noticed something striking. Take the vector for "king". Subtract "man". Add
@@ -131,7 +131,7 @@ Embeddings also absorb whatever patterns are in their training text, including i
 One more limit. These input embeddings are context-free. "Bank" gets exactly the same vector beside
 a river and inside a bank account. Fixing that is the job of attention, in the next episode.
 
-## [10:02] Where is each token? Positions
+## [10:01] Where is each token? Positions
 
 There is still a hole in our scheme. Compare these two sentences. Same tokens, different order,
 opposite meaning. After embedding, both are the same collection of vectors. And the attention
@@ -142,7 +142,7 @@ position embedding. For "cat" at position 1, that gives 1.0, 0.1, −0.2. Now th
 different positions produces two different vectors. Word order is back in the data. It also sets a
 hard limit: with 1,024 rows in that table, GPT-2 cannot read more than 1,024 tokens at once.
 
-## [11:06] Sinusoidal positions, and a preview of RoPE
+## [11:05] Sinusoidal positions, and a preview of RoPE
 
 The original transformer, in 2017, used a fixed formula instead of a learned table: the sinusoidal
 positional encoding. "pos" is the token's position: 0, 1, 2, and so on. "i" counts pairs of
@@ -156,7 +156,7 @@ learned, so there is no table to run out of. Most recent models use a third meth
 embeddings, or RoPE, which rotates vectors inside the attention step. We will meet it in episode
 eleven.
 
-## [12:18] Where we stand
+## [12:17] Where we stand
 
 Let's take stock. Text went in. The tokenizer cut it into tokens, and looked up their IDs. The
 embedding matrix turned each ID into a vector that says what the token is. Positional information
@@ -165,7 +165,7 @@ is what enters the first transformer layer. But notice what is missing. Each vec
 one token alone. It knows nothing about its neighbours. Letting tokens exchange information is the
 breakthrough idea we turn to next.
 
-## [12:56] Recap
+## [12:55] Recap
 
 Let's recap, with five key takeaways. One. Tokenization turns text into integers: the text is cut
 into tokens from a fixed vocabulary, and each token is replaced by its ID. Two. Byte pair encoding
@@ -176,7 +176,7 @@ pulls tokens used in similar contexts toward each other, so distance and directi
 space carry meaning. Five. Positional information is added to every token vector, giving a matrix of
 shape sequence length by d_model that enters the transformer.
 
-## [13:50] Review questions
+## [13:49] Review questions
 
 Here are five questions to check your understanding. Pause the video and try to answer each one out
 loud. Why do language models use subword tokens rather than single characters or whole words? In
@@ -184,14 +184,14 @@ byte pair encoding, what happens in one merge step? What is the shape of GPT-2 s
 embedding matrix, and what does one row hold? Why is an embedding lookup the same as multiplying by
 a one-hot vector? And what goes wrong if positional information is left out?
 
-## [14:25] Exercises
+## [14:23] Exercises
 
 And two exercises. First: by hand, using the six merges we learned in this episode, tokenize the
 words "newest", "slow" and "wider". Then check your answers with the demo code. Second: run the real
 GPT-2 tokenizer on your own name, and on one long, unusual word. Add or remove a leading space, and
 watch the token IDs change.
 
-## [14:52] Next episode
+## [14:51] Next episode
 
 In the next episode: attention, the breakthrough idea. We will see how each token asks a question of
 every other token, and how the answers reshape its vector, so that "bank" finally knows which bank

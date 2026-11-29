@@ -1,4 +1,13 @@
-# The Architecture of Large Language Models — code examples
+# The Architecture of Large Language Models
+
+### Video course created with Claude Code with Fable 5.2
+
+### Follow along with the [YouTube playlist](https://www.youtube.com/playlist?list=PLNUPhIayvx0c).
+
+This course was selfishly created for me to better understand LLMs under the hood from the transformer architecture down to the neural net and the mathematics. I found it useful and wanted to share with everyone else.
+
+
+## The Code
 
 Runnable Python demos and Jupyter notebooks for the video course
 **The Architecture of Large Language Models**: 16 episodes that go from
@@ -30,12 +39,12 @@ pip install torch numpy matplotlib tiktoken jupyterlab
 Two packages are optional:
 
 - `tiktoken` provides the real GPT-2 tokenizer used in Episodes 1, 8, 11 and 16.
-  It downloads the GPT-2 vocabulary the first time it is used, so it needs an
-  internet connection once. Without it, the scripts that use it skip that
-  section and say so.
+It downloads the GPT-2 vocabulary the first time it is used, so it needs an
+internet connection once. Without it, the scripts that use it skip that
+section and say so.
 - `transformers` (`pip install transformers`) is used only by Episode 11, to
-  check its hand-built GPT-2 against the Hugging Face implementation. It is
-  skipped if not installed.
+check its hand-built GPT-2 against the Hugging Face implementation. It is
+skipped if not installed.
 
 No GPU is needed. The tiny GPT uses Apple MPS or CUDA if either is available,
 and otherwise runs on the CPU.
@@ -155,7 +164,7 @@ last digits on another machine or PyTorch version.
 ## Third-party material
 
 - `python_demos/tiny_gpt/data/input.txt` is the "tiny Shakespeare" text
-  (Shakespeare's plays, public domain), as distributed with Andrej Karpathy's
-  [char-rnn](https://github.com/karpathy/char-rnn) project.
+(Shakespeare's plays, public domain), as distributed with Andrej Karpathy's
+[char-rnn](https://github.com/karpathy/char-rnn) project.
 - GPT-2 token ids come from OpenAI's GPT-2 vocabulary through the
-  [`tiktoken`](https://github.com/openai/tiktoken) library.
+[`tiktoken`](https://github.com/openai/tiktoken) library.

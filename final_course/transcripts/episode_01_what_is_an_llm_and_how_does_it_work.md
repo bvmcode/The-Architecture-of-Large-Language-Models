@@ -31,7 +31,7 @@ we want, and the computer works out the rules for itself. Inside machine learnin
 which uses a particular kind of learner, called a neural network, built from many layers. And large
 language models are deep learning systems trained on text. That is where we are headed.
 
-## [1:43] A machine full of dials
+## [1:42] A machine full of dials
 
 So what is a neural network? For now, think of it as a machine with an input, an output, and a very
 large number of adjustable dials. Numbers go in. The machine multiplies and adds them according to
@@ -52,7 +52,7 @@ answer with a single word. It gives every possible continuation a probability. "
 but the principle is exact: the output of a language model is a probability for every possible next
 piece of text.
 
-## [3:17] Tokens
+## [3:16] Tokens
 
 I keep saying "piece of text" rather than "word", and that is deliberate. Language models do not
 read letters, or whole words. They read tokens. A token is a chunk of text: often a whole word,
@@ -72,7 +72,7 @@ for eight hours a day, would take a person about five thousand years. And third,
 all those dials on all that text takes weeks or months of arithmetic, on thousands of specialized
 processors.
 
-## [4:55] How the dials get set
+## [4:54] How the dials get set
 
 How do the dials get set? Through a process called training, and its core idea is surprisingly
 simple. Take a piece of real text, written by a person. Hide the next token, and ask the model to
@@ -83,7 +83,7 @@ that would have made the correct token more likely. Repeat this billions of time
 amount of text, and the loss falls. The predictions become good. Notice that nobody labels anything
 by hand. The text supplies its own answers, which is why it is possible to train on so much of it.
 
-## [5:48] Why prediction looks like intelligence
+## [5:47] Why prediction looks like intelligence
 
 This may sound too simple to explain what these systems can do. Predicting the next token: is that
 not just fancy autocomplete? Consider what it takes to predict well. To finish this sentence, you
@@ -125,7 +125,7 @@ answers appear piece by piece. The technical term is autoregressive generation: 
 part of the next input. Everything a chat assistant writes, whether an essay, a program, or a poem,
 is produced by this one loop.
 
-## [8:55] The road ahead
+## [8:54] The road ahead
 
 That is the whole system from a distance. The rest of the course takes it apart, one piece at a
 time. Next, we build the mathematical toolkit: vectors, matrices, and derivatives. Then neural
@@ -152,7 +152,7 @@ same thing as a word? What three things make a language model large? What change
 during training, but not during inference? And why does a chatbot's answer appear one piece at a
 time?
 
-## [10:45] Exercises
+## [10:44] Exercises
 
 And two exercises. First: pick any sentence and stop halfway. Write down your top three guesses for
 the next word, and give each a probability. You have just done by hand what a language model
