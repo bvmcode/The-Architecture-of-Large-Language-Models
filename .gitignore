@@ -1,0 +1,15 @@
+# Ignore everything at the repository root.
+/*
+
+# Keep these files.
+!.gitignore
+!/README.md
+
+# Keep these trees.
+!/python_demos/
+!/notebooks/
+
+# Keep only transcripts under final_course.
+!/final_course/
+/final_course/*
+!/final_course/transcripts/

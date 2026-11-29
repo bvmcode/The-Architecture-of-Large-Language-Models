@@ -1,0 +1,72 @@
+{
+  "logit_gradient": {
+    "B": 4,
+    "T": 32,
+    "N": 128,
+    "numbers_compared": 8320,
+    "max_abs_difference": 4.656612873077393e-10,
+    "loss": 1.8197243213653564,
+    "loss_by_hand": 1.8197240829467773,
+    "context": "the be",
+    "target": "s",
+    "rows": [
+      {
+        "char": "a",
+        "p": 0.30002641677856445,
+        "one_hot": 0,
+        "by_hand": 0.002343956381082535,
+        "autograd": 0.002343956381082535
+      },
+      {
+        "char": "n",
+        "p": 0.18472495675086975,
+        "one_hot": 0,
+        "by_hand": 0.00144316372461617,
+        "autograd": 0.00144316372461617
+      },
+      {
+        "char": "s",
+        "p": 0.11542976647615433,
+        "one_hot": 1,
+        "by_hand": -0.006910705007612705,
+        "autograd": -0.006910705007612705
+      },
+      {
+        "char": "l",
+        "p": 0.10577717423439026,
+        "one_hot": 0,
+        "by_hand": 0.0008263841737061739,
+        "autograd": 0.0008263842901214957
+      },
+      {
+        "char": "d",
+        "p": 0.09089451283216476,
+        "one_hot": 0,
+        "by_hand": 0.0007101133815012872,
+        "autograd": 0.0007101134397089481
+      }
+    ],
+    "model": "trained checkpoint"
+  },
+  "head_weight_gradient": {
+    "shape": [
+      65,
+      128
+    ],
+    "max_abs_difference": 7.450580596923828e-09
+  },
+  "nudge_one_weight": {
+    "weight": "blocks[0].attn.W_Q.weight[3,7]",
+    "eps": 1e-05,
+    "numerical": 0.0010501612690561046,
+    "autograd": 0.001050161265857779
+  },
+  "reference_checks": {
+    "attention_vs_sdpa": 1.1920928955078125e-07,
+    "future_attention_weight": 0.0,
+    "module_vs_nn_multihead": 5.960464477539063e-08,
+    "layernorm_vs_nn": 4.76837158203125e-07,
+    "causality_earlier_logits_change": 0.0,
+    "causality_last_logits_change": 12.361900329589844
+  }
+}

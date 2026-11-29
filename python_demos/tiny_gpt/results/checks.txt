@@ -1,0 +1,24 @@
+model: trained checkpoint, 824,832 parameters
+
+PART A — autograd is the chain rule of Episode 6
+A1  loss by hand, mean of -ln p(correct): 1.819724    F.cross_entropy: 1.819724
+A2  dL/dlogits = (softmax - one_hot) / N   with N = 128
+    largest difference from autograd over 8,320 numbers: 4.66e-10
+    one position: the model has read 'the be'; the correct next character is 's'
+      char        p  one-hot      by hand     autograd
+       'a'   0.3000        0    +0.002344    +0.002344
+       'n'   0.1847        0    +0.001443    +0.001443
+       's'   0.1154        1    -0.006911    -0.006911
+       'l'   0.1058        0    +0.000826    +0.000826
+       'd'   0.0909        0    +0.000710    +0.000710
+A3  dL/dW_head = (dL/dlogits)^T · h   shape (65, 128)   largest difference from autograd: 7.45e-09
+A4  nudge W_Q[3,7] of block 1 by ±1e-05:  (L+ - L-) / 2eps = +0.00105016    autograd: +0.00105016
+
+PART B — our layers against PyTorch's own
+B1  softmax(QK^T/sqrt(d_k) + mask) V   vs F.scaled_dot_product_attention: max difference 1.19e-07
+    largest attention weight on a future token: 0.0     rows sum to 1 within 1.2e-07
+B2  CausalSelfAttention                vs nn.MultiheadAttention:          max difference 5.96e-08
+B3  LayerNorm                          vs nn.LayerNorm:                   max difference 4.77e-07
+B4  change the last character: earlier logits move by 0.0e+00, the last position's by 12.36
+
+All checks passed.  (results/checks.json)

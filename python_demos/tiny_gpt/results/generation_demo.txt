@@ -1,0 +1,57 @@
+Prompt: 'ROMEO:'   seed: 0   (trained tiny GPT, results/checkpoint.pt)
+
+================ temperature 0.3, top_k None ================
+ROMEO:
+The matter will be so much extremes and the rest,
+And with the bear which the sea wife of the world
+Who hath we been and with the father of the death,
+And the shadow of the cheek of some strength,
+And therefore I may married the world of t
+
+================ temperature 0.8, top_k None ================
+ROMEO:
+The more is with the duke and and all the strength
+As week to wash my streets seem lies.
+There is not of lord and reasons in right,
+So distiny of we will devise this head.
+
+PERDITA:
+By what shall have your grace
+To look on nothing fight.
+
+
+
+================ temperature 1.0, top_k None ================
+ROMEO:
+Three faithful with too dear, and ald I tossue Menenus,
+I did were myself out seemely so good dost.
+
+Northork:
+Why, amen: if I would not have soon early mark,
+'Sir on the great contraved from me.'
+
+HORTENSIO:
+Pray you must not say 'do you 
+
+================ temperature 1.5, top_k None ================
+ROMEO:
+Port his kind self WarHife!ex,
+Alacks I tost thee, further for and Maybal
+Doth behels! Take him; that's your wakew
+Jace:s your foer nends after, you woot do.
+
+Shepire:
+She, by scoanss uzzgau! Bruish I fearful hide.
+My moon, help you at our
+
+================ temperature 1.0, top_k 5 ================
+ROMEO:
+The child has the field a meaning,
+And well there shall I dine at the strange. But
+the same in the people's discovery.
+
+MENENIUS:
+A noble petty!
+When hope is the wiser of a great and sucred
+That show'd the selfsame of mine enemies,
+And the
